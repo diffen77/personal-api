@@ -10,3 +10,9 @@ build/
 .idea/
 .vscode/
 *.swp
+# Cortex local storage
+.context/*
+!.context/config.yaml
+!.context/rules.yaml
+!.context/ontology.cypher
+.npm-cache/

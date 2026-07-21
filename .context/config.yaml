@@ -1,0 +1,17 @@
+repo_id: personal-api
+source_paths:
+  - .
+truth_order:
+  - ADR
+  - RULE
+  - CODE
+  - WIKI
+# Tuned together with the midrank-percentile graph_score in searchResults.ts.
+ranking:
+  semantic: 0.40
+  graph: 0.25
+  trust: 0.20
+  recency: 0.15
+runtime:
+  top_k: 5
+  include_uncertainties: true
